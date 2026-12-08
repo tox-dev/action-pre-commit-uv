@@ -79,7 +79,7 @@ jobs:
       dry-run: true
   hooks:
     name: 🧹 Hooks under the cooldown
-    uses: tox-dev/github-workflows/.github/workflows/cooled-hooks.yaml@04cbbe29de78a2da481aaeb40231b7ef5ec262c9 # 6.8.8
+    uses: tox-dev/github-workflows/.github/workflows/cooled-hooks.yaml@b9f1edf8ded87a4b7cf02bf504b23b3deac0309f # 6.9.0
     permissions:
       contents: read
   gate:
@@ -90,6 +90,6 @@ jobs:
     permissions: {}
     steps:
       - name: 🚦 Require all needed jobs to pass
-        uses: tox-dev/github-workflows/required-checks@6.8.8
+        uses: tox-dev/github-workflows/required-checks@6.9.0
         with:
           needs: ${{ toJSON(needs) }}
