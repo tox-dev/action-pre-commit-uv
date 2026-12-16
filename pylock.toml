@@ -319,28 +319,28 @@ sha256 = "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2"
 
 [[packages]]
 name = "prek"
-version = "0.6.0"
+version = "0.6.1"
 marker = "\"release-prepare\" in dependency_groups"
 requires-python = ">=3.8"
 index = "https://pypi.org/simple/"
 
 [packages.sdist]
-name = "prek-0.6.0.tar.gz"
-upload-time = 2026-12-01T12:09:32.858891+00:00
-url = "https://files.pythonhosted.org/packages/05/61/7741de843f618abf4804f0d58147647f94adea640b1ad4046f3dab6492fc/prek-0.6.0.tar.gz"
-size = 641996
+name = "prek-0.6.1.tar.gz"
+upload-time = 2026-12-07T08:22:25.043614+00:00
+url = "https://files.pythonhosted.org/packages/a9/77/818abe7c16ca9b2b292578905827c7c337785e79e3412988b8510a21cc24/prek-0.6.1.tar.gz"
+size = 660424
 
 [packages.sdist.hashes]
-sha256 = "246a582b750d3fd0a7137e28c362585f70940cdcf120b5883186f454090a04cb"
+sha256 = "cfcd0c882703d3d03d19906db6fa186eaceea70ce52c43c6b62496c96b68035c"
 
 [[packages.wheels]]
-name = "prek-0.6.0-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
-upload-time = 2026-12-01T12:09:23.914774+00:00
-url = "https://files.pythonhosted.org/packages/79/64/aeabfabb891ddb7e0a61681c0a6d67f061192f4ee095459d51572e23ecc6/prek-0.6.0-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
-size = 6140293
+name = "prek-0.6.1-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
+upload-time = 2026-12-07T08:22:14.370803+00:00
+url = "https://files.pythonhosted.org/packages/39/49/8f0973ac4aa6bffa8dd16322c4aad90a752594734d23ce845363985c1465/prek-0.6.1-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
+size = 6169534
 
 [packages.wheels.hashes]
-sha256 = "71c2891a16b5d775c6e0a6e7f13b7b2508e1e1ea1e22f5a06edbcd3a52b0dae4"
+sha256 = "616db4fe4ba0f2d9e84a8993dde35ea772210e878bf037ee4c7bc4fc447d32bd"
 
 [[packages]]
 name = "release-creator"
@@ -431,47 +431,48 @@ sha256 = "ae4d223e6aadaff98d29b7f09e58d9c9ccf4cd3b455a2d2e0486d432cd8bf660"
 
 [[packages]]
 name = "wcwidth"
-version = "0.9.5"
+version = "0.9.6"
 marker = "\"release-news\" in dependency_groups or \"release-notes\" in dependency_groups or \"release-prepare\" in dependency_groups"
 requires-python = ">=3.9"
 index = "https://pypi.org/simple/"
 
 [packages.sdist]
-name = "wcwidth-0.9.5.tar.gz"
-upload-time = 2026-11-21T21:40:03.823106+00:00
-url = "https://files.pythonhosted.org/packages/8e/da/d59374b2c893ae70a41fdb064637ccef218f25df8c67e5431a96708235d9/wcwidth-0.9.5.tar.gz"
-size = 1020887
+name = "wcwidth-0.9.6.tar.gz"
+upload-time = 2026-12-03T15:41:31.089476+00:00
+url = "https://files.pythonhosted.org/packages/26/a7/47de4acf6d05145685a9c8ac9de666af935a1cf491197e8add76d4c4f21d/wcwidth-0.9.6.tar.gz"
+size = 1029157
 
 [packages.sdist.hashes]
-sha256 = "713534e2ecb16e0fc39f19e0a5dda997da76d010953e9e8f803e7971f8accd80"
+sha256 = "17ed780897b9dcc95eb71324425b2bc0500a6f4d4f2461db6ac4fd212daa3f3c"
 
 [[packages.wheels]]
-name = "wcwidth-0.9.5-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
-upload-time = 2026-11-21T21:39:25.267467+00:00
-url = "https://files.pythonhosted.org/packages/5a/cb/55c50713af3697d7dc88b99763826e77ac1e5cec515670c9400a6dee980e/wcwidth-0.9.5-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
-size = 822732
+name = "wcwidth-0.9.6-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
+upload-time = 2026-12-03T15:40:55.094170+00:00
+url = "https://files.pythonhosted.org/packages/b8/5e/bdc1d849bea14c735c8a9f467c7b807e6618b63a7dba2e90bee43a122492/wcwidth-0.9.6-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
+size = 827267
 
 [packages.wheels.hashes]
-sha256 = "61ffb194ccf2224ff552b46912aa44f1bc841f8ef751b193335b317a286b7c03"
+sha256 = "d71521ccee1bf117a6cc7d1fed8c8d926e908e5b8cda9bc6f84fef386be7233b"
 
 [[packages.wheels]]
-name = "wcwidth-0.9.5-py3-none-any.whl"
-upload-time = 2026-11-21T21:40:02.438683+00:00
-url = "https://files.pythonhosted.org/packages/ca/77/61587cff9534a911b3116009f42de1edb2fa12bbb7c45ca92c4a415993f1/wcwidth-0.9.5-py3-none-any.whl"
-size = 329353
+name = "wcwidth-0.9.6-py3-none-any.whl"
+upload-time = 2026-12-03T15:41:29.774359+00:00
+url = "https://files.pythonhosted.org/packages/d0/fa/11b9b721d6e4026b4552b5f344e1c115b08684bfb42824d790c060434799/wcwidth-0.9.6-py3-none-any.whl"
+size = 329650
 
 [packages.wheels.hashes]
-sha256 = "ef205150ff317032d633de2d8ca26d03dc8d5ba6a00294f6acfd1d0cfe1365d6"
+sha256 = "a1e564ff7fc57c735e8d798048c2be7ccad6f6e8caa5e2e44979ec56b98aa85c"
 
 [tool.nab]
 nab-version = "0.0.32"
-created-at = 2026-12-08T20:07:37.970566+00:00
+created-at = 2026-12-16T03:34:25.359098+00:00
 command-line = [
     "nab",
     "lock",
     "--all-groups",
     "--all-extras",
     "--no-cache",
+    "--upgrade",
 ]
 input-path = "pyproject.toml"
 mode = "universal"
@@ -482,6 +483,6 @@ platforms = [
 
 [tool.nab.validation]
 version = 1
-all-inputs-sha256 = "bbdfba0d375689881ff8958f23e06971c5058414c0d66a8c1c3046e115cc86ff"
-selection-inputs-sha256 = "7b761feebba8cc6e5bca061e011b4a6773fd2f06b23c10637850398950193c60"
-contents-sha256 = "31f0afcb12f2b285043cdaf1810e293f060e2dfea3ecd02774b570978bc1718b"
+all-inputs-sha256 = "da3695cc549256e071e1279526841067a96f5b2249fa949db6fc84a3f5812561"
+selection-inputs-sha256 = "25898298ac559c7ea1b68dc539e554ae2eaea2d0d6f9b3a9c941607398160222"
+contents-sha256 = "51611a6f8a5f4c16a17b5fd964e39cd39b797204ed76afbc1d018d3d8d4c34c2"
