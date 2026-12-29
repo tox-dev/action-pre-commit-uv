@@ -76,28 +76,28 @@ sha256 = "93ebae3f7d1cd0ce5e49cdc8df2e83c54596fe2f1971767738efb78f43e4032b"
 
 [[packages]]
 name = "docutils"
-version = "0.23.1"
+version = "0.23.2"
 marker = "\"release-news\" in dependency_groups or \"release-notes\" in dependency_groups or \"release-prepare\" in dependency_groups"
 requires-python = ">=3.9"
 index = "https://pypi.org/simple/"
 
 [packages.sdist]
-name = "docutils-0.23.1.tar.gz"
-upload-time = 2026-12-01T15:56:28.485157+00:00
-url = "https://files.pythonhosted.org/packages/aa/ff/f2b6db8d41a56842f480de6ee43f5112f5b40981d99327d3733731b1c376/docutils-0.23.1.tar.gz"
-size = 2304939
+name = "docutils-0.23.2.tar.gz"
+upload-time = 2026-12-17T21:28:22.487079+00:00
+url = "https://files.pythonhosted.org/packages/7b/23/ea3a45c92502f5ce03735e02bbd9ce2f140817a0768f728cfa7307f7acc5/docutils-0.23.2.tar.gz"
+size = 2305517
 
 [packages.sdist.hashes]
-sha256 = "8a83ac8810e41228b6f20e96a183abd2460a1757f78e2603e3d4b31fe7d29622"
+sha256 = "fec9e0c783ddf63dd47727924e28382f5ba2ceae089eb68f150781cd8c4a8bee"
 
 [[packages.wheels]]
-name = "docutils-0.23.1-py3-none-any.whl"
-upload-time = 2026-12-01T15:56:22.876824+00:00
-url = "https://files.pythonhosted.org/packages/be/fd/feddc9e9b09e73ae49bca0e684b3ac24527e8d14b19acdebb5d9ca25599d/docutils-0.23.1-py3-none-any.whl"
-size = 634982
+name = "docutils-0.23.2-py3-none-any.whl"
+upload-time = 2026-12-17T21:28:13.770652+00:00
+url = "https://files.pythonhosted.org/packages/47/c2/147f3302953496a8cd6e4ae53f51b8d1633e684f3bf2f298507a7e9cf5eb/docutils-0.23.2-py3-none-any.whl"
+size = 635073
 
 [packages.wheels.hashes]
-sha256 = "08633ce67a7bf227823a363043f0b0e7b6d731e473276349f3a44f5cba39b0e4"
+sha256 = "6a1fd7a2f948c0f79c004e7667a1e33a7bd201c3eacdcdede797bf5d5ac23d57"
 
 [[packages]]
 name = "jinja2"
@@ -129,7 +129,7 @@ sha256 = "85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67"
 
 [[packages]]
 name = "markdown-it-py"
-version = "4.3.0"
+version = "4.4.0"
 marker = "\"release-news\" in dependency_groups or \"release-notes\" in dependency_groups or \"release-prepare\" in dependency_groups"
 requires-python = ">=3.10"
 dependencies = [
@@ -138,22 +138,22 @@ dependencies = [
 index = "https://pypi.org/simple/"
 
 [packages.sdist]
-name = "markdown_it_py-4.3.0.tar.gz"
-upload-time = 2026-11-10T16:18:30.467403+00:00
-url = "https://files.pythonhosted.org/packages/16/fc/cee2c45553c9a9bf77d8b0c391560c556d7ed756b1f0bb35eb5d48db09ea/markdown_it_py-4.3.0.tar.gz"
-size = 242701
+name = "markdown_it_py-4.4.0.tar.gz"
+upload-time = 2026-12-16T14:30:19.294132+00:00
+url = "https://files.pythonhosted.org/packages/d6/42/7307c420a8571c10f5a10ecc9f5cccbb433093f4ba69e03f32efb09e05e6/markdown_it_py-4.4.0.tar.gz"
+size = 266697
 
 [packages.sdist.hashes]
-sha256 = "91a58fa5b72c71a40cf7177250fd767480d7a2bb3ac426ccfb76fb90305fdaaa"
+sha256 = "fd3818d620986c906b06e15cd8d2013a55fe58c948ce1fe6f2ebf926145a0503"
 
 [[packages.wheels]]
-name = "markdown_it_py-4.3.0-py3-none-any.whl"
-upload-time = 2026-11-10T16:18:28.975379+00:00
-url = "https://files.pythonhosted.org/packages/c9/31/5f0ac2f1a1c67423c995c731a11cd4ad05d081a2be969d74f868bdb9cc70/markdown_it_py-4.3.0-py3-none-any.whl"
-size = 96951
+name = "markdown_it_py-4.4.0-py3-none-any.whl"
+upload-time = 2026-12-16T14:30:17.970676+00:00
+url = "https://files.pythonhosted.org/packages/18/9e/fe8e0e95757f448e97099819bdfcd0efeea28b85abb4944c13fa9165fe16/markdown_it_py-4.4.0-py3-none-any.whl"
+size = 100181
 
 [packages.wheels.hashes]
-sha256 = "7aa1511a46c39138de78d9eba92ce47e63124d8003fc98b3a351909e04239efa"
+sha256 = "54aabf22be5c222fb6267aa11bed4c616658c7cee1ba0dc9bd87a1e3258395ad"
 
 [[packages]]
 name = "markupsafe"
@@ -241,7 +241,7 @@ sha256 = "7305a50efd2a140d7c83505b58e3ac5df2b09e293f9bbe72f6c7bee8c678b005"
 
 [[packages]]
 name = "mdit-py-plugins"
-version = "0.7.0"
+version = "0.8.0"
 marker = "\"release-news\" in dependency_groups or \"release-notes\" in dependency_groups or \"release-prepare\" in dependency_groups"
 requires-python = ">=3.10"
 dependencies = [
@@ -250,22 +250,22 @@ dependencies = [
 index = "https://pypi.org/simple/"
 
 [packages.sdist]
-name = "mdit_py_plugins-0.7.0.tar.gz"
-upload-time = 2026-11-10T16:29:31.081315+00:00
-url = "https://files.pythonhosted.org/packages/ad/a4/77a4e1be19fd9b08993c76d5e54979ac836b327754f1f5fecfed1b56cc67/mdit_py_plugins-0.7.0.tar.gz"
-size = 51268
+name = "mdit_py_plugins-0.8.0.tar.gz"
+upload-time = 2026-12-16T17:23:38.819265+00:00
+url = "https://files.pythonhosted.org/packages/29/89/fdbd5e6b47375564709eacb00d1c546e5f707d2a4e834e40ba8e7f77460d/mdit_py_plugins-0.8.0.tar.gz"
+size = 56997
 
 [packages.sdist.hashes]
-sha256 = "26d2179227aaf4d1dc7acffe7a738cbd15cade6b5a61cff0a2cbf9fed93efede"
+sha256 = "7a6e8cfb7e01906ea60ac6d81b2375090a06e32484fcf2f6aa55dd56b00c3c26"
 
 [[packages.wheels]]
-name = "mdit_py_plugins-0.7.0-py3-none-any.whl"
-upload-time = 2026-11-10T16:29:29.847227+00:00
-url = "https://files.pythonhosted.org/packages/4d/d3/d07e61326f150944ead0da9d0b39fb20d7fa367bbc951b10fca6bb1c7382/mdit_py_plugins-0.7.0-py3-none-any.whl"
-size = 72937
+name = "mdit_py_plugins-0.8.0-py3-none-any.whl"
+upload-time = 2026-12-16T17:23:37.525657+00:00
+url = "https://files.pythonhosted.org/packages/14/48/4e237c2bdf843b527a6f5ef23681974335ff92653b5729290d9d44539916/mdit_py_plugins-0.8.0-py3-none-any.whl"
+size = 78930
 
 [packages.wheels.hashes]
-sha256 = "7f8e30403f3dd8bfe3afcdcbc6e61066d3f2e714167507b9c26eb385ec399353"
+sha256 = "f8a0ef23a46fd7f647512f9df77b66aefeabd9909ac0fa384ccfa5619c06f31d"
 
 [[packages]]
 name = "mdurl"
@@ -319,32 +319,32 @@ sha256 = "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2"
 
 [[packages]]
 name = "prek"
-version = "0.6.1"
+version = "0.6.2"
 marker = "\"release-prepare\" in dependency_groups"
 requires-python = ">=3.8"
 index = "https://pypi.org/simple/"
 
 [packages.sdist]
-name = "prek-0.6.1.tar.gz"
-upload-time = 2026-12-07T08:22:25.043614+00:00
-url = "https://files.pythonhosted.org/packages/a9/77/818abe7c16ca9b2b292578905827c7c337785e79e3412988b8510a21cc24/prek-0.6.1.tar.gz"
-size = 660424
+name = "prek-0.6.2.tar.gz"
+upload-time = 2026-12-21T05:37:44.818707+00:00
+url = "https://files.pythonhosted.org/packages/53/51/efb3cf06ed77ca361be6cc83473d683964172e41db84d38e7316df3c734a/prek-0.6.2.tar.gz"
+size = 693364
 
 [packages.sdist.hashes]
-sha256 = "cfcd0c882703d3d03d19906db6fa186eaceea70ce52c43c6b62496c96b68035c"
+sha256 = "52e8630613e396ec0276d830b5d27e336014e98ef9bc25ca4147ba5d4f4534d3"
 
 [[packages.wheels]]
-name = "prek-0.6.1-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
-upload-time = 2026-12-07T08:22:14.370803+00:00
-url = "https://files.pythonhosted.org/packages/39/49/8f0973ac4aa6bffa8dd16322c4aad90a752594734d23ce845363985c1465/prek-0.6.1-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
-size = 6169534
+name = "prek-0.6.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
+upload-time = 2026-12-21T05:37:32.061302+00:00
+url = "https://files.pythonhosted.org/packages/02/48/dee976537319ae9d107289f30acec213831c56095610058b323ab579319f/prek-0.6.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
+size = 6224604
 
 [packages.wheels.hashes]
-sha256 = "616db4fe4ba0f2d9e84a8993dde35ea772210e878bf037ee4c7bc4fc447d32bd"
+sha256 = "276c888230ee81f661e8e3e0d937064b3877befb0a32c76d47084c2f68d4f9f6"
 
 [[packages]]
 name = "release-creator"
-version = "4.4.1"
+version = "4.4.2"
 marker = "\"release-news\" in dependency_groups or \"release-notes\" in dependency_groups or \"release-prepare\" in dependency_groups"
 requires-python = ">=3.15"
 dependencies = [
@@ -358,22 +358,22 @@ dependencies = [
 index = "https://pypi.org/simple/"
 
 [packages.sdist]
-name = "release_creator-4.4.1.tar.gz"
-upload-time = 2026-12-14T03:32:40.426359+00:00
-url = "https://files.pythonhosted.org/packages/05/7e/98525ede3921ee8e97b9f458c446350ac2e48b618b52713fce357e9d24c5/release_creator-4.4.1.tar.gz"
-size = 171879
+name = "release_creator-4.4.2.tar.gz"
+upload-time = 2026-12-19T15:32:07.292449+00:00
+url = "https://files.pythonhosted.org/packages/69/23/29c0918ed93920cf81d2ce5acb629502bc501811c5a8419df0d0968ee88b/release_creator-4.4.2.tar.gz"
+size = 172409
 
 [packages.sdist.hashes]
-sha256 = "6a58437cf2a452c8ef6bf8d795195f9b87ece2a07eb4bc57fc33a6d4381dfd19"
+sha256 = "63250f75e4df49453942df82a0ebc6850214792c971e716a89ae74787264ef5c"
 
 [[packages.wheels]]
-name = "release_creator-4.4.1-py3-none-any.whl"
-upload-time = 2026-12-14T03:32:39.031084+00:00
-url = "https://files.pythonhosted.org/packages/ad/38/e6260b501314adf8d7ea3890aa3afaec042dbdd8eee0ded55cfc227f66cd/release_creator-4.4.1-py3-none-any.whl"
-size = 54788
+name = "release_creator-4.4.2-py3-none-any.whl"
+upload-time = 2026-12-19T15:32:06.168518+00:00
+url = "https://files.pythonhosted.org/packages/af/0f/48be668c676da1e964edabb9c02590b84e77351b9494f482c7cb9add3bf5/release_creator-4.4.2-py3-none-any.whl"
+size = 54968
 
 [packages.wheels.hashes]
-sha256 = "b318faa4d44dda519b410b55f264efb2184132a07a0db4f8c74532b214531f22"
+sha256 = "d36abd8c0440f316f424ca9f1279048688ea6677ac45b60f3ca74969eed48bbb"
 
 [[packages]]
 name = "setuptools"
@@ -464,14 +464,14 @@ size = 329650
 sha256 = "a1e564ff7fc57c735e8d798048c2be7ccad6f6e8caa5e2e44979ec56b98aa85c"
 
 [tool.nab]
-nab-version = "0.0.32"
-created-at = 2026-12-16T03:34:25.359098+00:00
+nab-version = "0.0.34"
+created-at = 2026-12-29T16:19:57.634414+00:00
 command-line = [
     "nab",
     "lock",
+    "--no-cache",
     "--all-groups",
     "--all-extras",
-    "--no-cache",
     "--upgrade",
 ]
 input-path = "pyproject.toml"
@@ -483,6 +483,6 @@ platforms = [
 
 [tool.nab.validation]
 version = 1
-all-inputs-sha256 = "da3695cc549256e071e1279526841067a96f5b2249fa949db6fc84a3f5812561"
-selection-inputs-sha256 = "25898298ac559c7ea1b68dc539e554ae2eaea2d0d6f9b3a9c941607398160222"
-contents-sha256 = "51611a6f8a5f4c16a17b5fd964e39cd39b797204ed76afbc1d018d3d8d4c34c2"
+all-inputs-sha256 = "45d690b81ad329f7750aea73f010d6e9a82bfc11e17c16a0a1a937ff218080dd"
+selection-inputs-sha256 = "8f6de6797c7a7c9b344a0204ad106fc6674908588dedea3f4a730133ee982566"
+contents-sha256 = "8f51c34a94c2ac552081a03857344cf5055207dada0e960a15653253214f9f37"
